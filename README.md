@@ -443,6 +443,7 @@ Multimodal histology–omics resources pairing H&E images with gene expression, 
 - [**ACL 2025**] Focus on What Matters: Enhancing Medical Vision-Language Models with Automatic Attention Alignment Tuning [[pdf]](https://arxiv.org/pdf/2505.18503) [[code]](https://github.com/Aofei-Chang/A3Tune)
 - [**ICCV 2025**] Medical World Model: Generative Simulation of Tumor Evolution for Treatment Planning [[pdf]](https://arxiv.org/pdf/2506.02327) [[code]](https://github.com/scott-yjyang/MeWM)
 - [**arXiv 2025**] LLaDA-MedV: Exploring Large Language Diffusion Models for Biomedical Image Understanding [[pdf]](https://www.arxiv.org/pdf/2508.01617) [[code]](https://github.com/LLM-VLM-GSL/LLaDA-MedV)
+- [**arXiv 2025**] **MedGemma Technical Report** [[pdf]](https://arxiv.org/abs/2507.05201) [[code]](https://github.com/Google-Health/medgemma)
 
 ### 2026
 - [**ICLR 2026**] **Photon**: Speedup Volume Understanding with Efficient Multimodal Large Language Models [[pdf]](https://arxiv.org/pdf/2603.25155) [[code]](https://github.com/alibaba-damo-academy/Photon)
